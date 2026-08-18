@@ -1,21 +1,26 @@
 # Hi 👋, I'm Sumit Barnawar
-🎓 Computer Science & Engineering Student  
-💻 Passionate about Programming, Full-Stack Development and AI/ML  
 
-🌏 From Nepal 🇳🇵 | Currently studying in India 🇮🇳
+🎓 2nd-year Computer Science & Engineering Student at **SRM IST (KTR)**
+💻 Web Developer | Automation Enthusiast | Problem Solver
 
 ---
 
 ## 👨‍💻 About Me
 
-🔭 I’m currently working on: Improving my C++ programming and practicing Data Structures & Algorithms
+I build **web applications and automate workflows** — currently a 2nd-year CS Engineering student at **SRM IST (KTR)**.
 
-👯 I’m looking to collaborate on: Beginner-friendly web development and open source projects
+I work across the **MERN-ish stack** — React, Node.js, and Firebase — and enjoy turning rough ideas into working products. Beyond coursework, I use **n8n** to automate repetitive tasks, because I'd rather spend time solving new problems than doing the same one twice.
 
-🤝 I’m looking for help with: Advanced C++ concepts and problem solving strategies
+### 🚀 What I'm Currently Focused On
 
-🌱 I’m currently learning: C++, Python and Data Structures & Algorithms
+* 🧠 Sharpening my **DSA and problem-solving fundamentals**
+* 🛠️ Building and shipping **side projects end-to-end**, not just tutorials
+* ⚡ Exploring where **automation and web development** intersect
 
-💬 Ask me about: HTML, CSS, WordPress, React basics and beginner programming
+### 🎯 Long-Term Goal
 
-⚡ Fun fact: I started coding with web development and now exploring AI/ML and software engineering
+I want to work on products that **people actually use** — and get better at software engineering one project at a time.
+
+🤝 Always open to connecting with fellow builders or chatting about **web development and automation projects**.
+
+**Feel free to reach out!**
